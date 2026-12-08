@@ -6,7 +6,7 @@
 
 ### Academics:
 [<img align="left" width="22px" src="https://orcid.org/assets/vectors/orcid.logo.icon.svg"/>](https://orcid.org/0000-0002-8644-9647)
-[<img align="left" width="22px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/ResearchGate_icon_SVG.svg/1200px-ResearchGate_icon_SVG.svg.png"/>](https://www.researchgate.net/profile/Fernando-Lima-29)
+[<img align="left" width="22px" src="[https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/ResearchGate_icon_SVG.svg/1200px-ResearchGate_icon_SVG.svg.png](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrBNDOoSUZ76jzByOK79QhqwHG-VPeFZvgtu8_4yd7SIssj_Kp)"/>](https://www.researchgate.net/profile/Fernando-Lima-29)
 [<img align="left" width="22px" src="https://publons.com/static/images/logos/square/blue_white_shadow.png"/>](https://publons.com/researcher/900002/fernando-lima/)
 [<img align="left" width="22px" src="https://iconape.com/wp-content/files/da/64524/svg/google-scholar.svg"/>](https://scholar.google.com/citations?user=Ct3qk9MAAAAJ&hl=en)
 [<img align="left" width="22px" src="https://arquivo.unifesp.br/images/icon/icon_lattes.svg"/>](http://lattes.cnpq.br/8565117468627118)
